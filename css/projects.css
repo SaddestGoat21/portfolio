@@ -1,6 +1,6 @@
 /* =========================================
-   SADDESTGOOAT21 — ACT 03 PROJECTS
-   DARK TORN-PAPER COLLAGE (#101010)
+SADDESTGOOAT21 — ACT 04 PROJECTS
+DARK TORN-PAPER COLLAGE (#101010)
 ========================================= */
 
 .projects-section {
@@ -236,6 +236,14 @@
     padding: 8px 12px 18px;
 }
 
+/* Centered single Coming Soon card */
+.projects-grid--single {
+    grid-template-columns: minmax(0, 560px);
+    justify-content: center;
+    padding-top: 24px;
+    padding-bottom: 36px;
+}
+
 .project-card {
     position: relative;
     isolation: isolate;
@@ -260,7 +268,13 @@
 .project-card:nth-child(3) { transform: rotate(0.7deg); }
 .project-card:nth-child(4) { transform: rotate(-1deg); }
 
-.project-card:hover {
+.project-card--coming-soon {
+    min-height: 280px;
+    transform: rotate(-0.8deg);
+}
+
+.project-card:hover,
+.project-card--coming-soon:hover {
     transform: rotate(0deg) translateY(-4px);
     z-index: 4;
 }
